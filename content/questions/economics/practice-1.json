@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Price elasticity of supply measures the responsiveness of",
+  "options": [
+   "quantity supplied to a change in price",
+   "original quantity to a new quantity",
+   "quantity demanded to a change in supply",
+   "price to a change in quantity supplied"
+  ],
+  "answer": "A",
+  "explanation": "It is % change in quantity supplied ÷ % change in price."
+ },
+ {
+  "number": 2,
+  "question": "Which of these is a feature of an imperfect market?",
+  "options": [
+   "Homogeneous products",
+   "Perfect mobility of factors of production",
+   "Perfect knowledge of the market",
+   "Preferential treatment of customers"
+  ],
+  "answer": "D",
+  "explanation": "The other options describe a perfect market."
+ },
+ {
+  "number": 3,
+  "question": "The basic economic problem of every society is",
+  "options": [
+   "inflation",
+   "taxation",
+   "scarcity",
+   "unemployment"
+  ],
+  "answer": "C",
+  "explanation": "Resources are limited while wants are unlimited."
+ },
+ {
+  "number": 4,
+  "question": "Opportunity cost is the",
+  "options": [
+   "next best alternative forgone",
+   "price of a substitute",
+   "money spent on a good",
+   "cost of production"
+  ],
+  "answer": "A",
+  "explanation": "Choosing one thing means giving up another."
+ },
+ {
+  "number": 5,
+  "question": "Demand curves normally slope downward from left to right because",
+  "options": [
+   "tastes change",
+   "more is bought at lower prices",
+   "supply rises with price",
+   "income is constant"
+  ],
+  "answer": "B",
+  "explanation": "This is the law of demand."
+ },
+ {
+  "number": 6,
+  "question": "A sustained rise in the general price level is called",
+  "options": [
+   "recession",
+   "deflation",
+   "devaluation",
+   "inflation"
+  ],
+  "answer": "D",
+  "explanation": "Inflation reduces the purchasing power of money."
+ },
+ {
+  "number": 7,
+  "question": "The reward for capital as a factor of production is",
+  "options": [
+   "profit",
+   "rent",
+   "wages",
+   "interest"
+  ],
+  "answer": "D",
+  "explanation": "Land earns rent, labour wages, and the entrepreneur profit."
+ },
+ {
+  "number": 8,
+  "question": "Which of these is a function of the central bank?",
+  "options": [
+   "Accepting deposits from the public",
+   "Paying workers' salaries",
+   "Issuing currency",
+   "Selling shares to individuals"
+  ],
+  "answer": "C",
+  "explanation": "The central bank also acts as banker to the government."
+ },
+ {
+  "number": 9,
+  "question": "Goods which are used together, such as car and petrol, are said to be in",
+  "options": [
+   "composite demand",
+   "competitive demand",
+   "derived demand",
+   "joint demand"
+  ],
+  "answer": "D",
+  "explanation": "They are complements."
+ },
+ {
+  "number": 10,
+  "question": "If total cost is ₦500 for producing 25 units, the average cost is",
+  "options": [
+   "₦25",
+   "₦475",
+   "₦20",
+   "₦12,500"
+  ],
+  "answer": "C",
+  "explanation": "500 ÷ 25 = 20."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Simplify 3⁴ × 3⁻².",
+  "options": [
+   "9",
+   "1/9",
+   "81",
+   "6"
+  ],
+  "answer": "A",
+  "explanation": "Add the indices: 3⁴⁻² = 3² = 9."
+ },
+ {
+  "number": 2,
+  "question": "Convert 1011₂ to base ten.",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "13"
+  ],
+  "answer": "A",
+  "explanation": "8 + 0 + 2 + 1 = 11."
+ },
+ {
+  "number": 3,
+  "question": "Solve 3x − 7 = 11.",
+  "options": [
+   "18",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "3x = 18, so x = 6."
+ },
+ {
+  "number": 4,
+  "question": "Find the roots of x² − 5x + 6 = 0.",
+  "options": [
+   "1 and 6",
+   "−1 and −6",
+   "2 and 3",
+   "−2 and −3"
+  ],
+  "answer": "C",
+  "explanation": "(x − 2)(x − 3) = 0."
+ },
+ {
+  "number": 5,
+  "question": "Evaluate log₁₀ 1000.",
+  "options": [
+   "10",
+   "3",
+   "30",
+   "100"
+  ],
+  "answer": "B",
+  "explanation": "10³ = 1000."
+ },
+ {
+  "number": 6,
+  "question": "The nth term of an arithmetic progression is 4n + 1. What is the common difference?",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": "D",
+  "explanation": "The coefficient of n is the common difference."
+ },
+ {
+  "number": 7,
+  "question": "Find the simple interest on ₦5,000 for 3 years at 4% per annum.",
+  "options": [
+   "₦1,500",
+   "₦200",
+   "₦5,600",
+   "₦600"
+  ],
+  "answer": "D",
+  "explanation": "I = PRT/100 = 5000 × 4 × 3 ÷ 100 = 600."
+ },
+ {
+  "number": 8,
+  "question": "Find the median of 7, 3, 9, 5, 11.",
+  "options": [
+   "7",
+   "5",
+   "35",
+   "9"
+  ],
+  "answer": "A",
+  "explanation": "In order: 3, 5, 7, 9, 11. The middle value is 7."
+ },
+ {
+  "number": 9,
+  "question": "A fair die is thrown once. What is the probability of getting a prime number?",
+  "options": [
+   "1/3",
+   "1/6",
+   "1/2",
+   "2/3"
+  ],
+  "answer": "C",
+  "explanation": "The primes are 2, 3 and 5: 3 of 6 outcomes."
+ },
+ {
+  "number": 10,
+  "question": "Differentiate y = 3x² + 2x with respect to x.",
+  "options": [
+   "6x² + 2",
+   "6x + 2",
+   "3x + 2",
+   "6x"
+  ],
+  "answer": "B",
+  "explanation": "Apply the power rule to each term."
+ }
+]

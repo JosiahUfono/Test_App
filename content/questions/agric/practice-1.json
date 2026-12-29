@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Which soil type has the highest water-holding capacity?",
+  "options": [
+   "Sand",
+   "Loamy sand",
+   "Gravel",
+   "Clay"
+  ],
+  "answer": "D",
+  "explanation": "Its very fine particles hold water tightly."
+ },
+ {
+  "number": 2,
+  "question": "The best soil for most crops is",
+  "options": [
+   "gravel",
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "answer": "C",
+  "explanation": "It balances drainage, aeration and nutrients."
+ },
+ {
+  "number": 3,
+  "question": "Which element is most needed for leafy growth in plants?",
+  "options": [
+   "Calcium",
+   "Phosphorus",
+   "Nitrogen",
+   "Iron"
+  ],
+  "answer": "C",
+  "explanation": "Yellowing leaves are a common sign of deficiency."
+ },
+ {
+  "number": 4,
+  "question": "Which of these crops is a legume?",
+  "options": [
+   "Cowpea",
+   "Yam",
+   "Cassava",
+   "Maize"
+  ],
+  "answer": "A",
+  "explanation": "Its root nodules house nitrogen-fixing bacteria."
+ },
+ {
+  "number": 5,
+  "question": "Growing different crops on the same land in a planned sequence is",
+  "options": [
+   "crop rotation",
+   "shifting cultivation",
+   "monocropping",
+   "mixed farming"
+  ],
+  "answer": "A",
+  "explanation": "It helps control pests and maintain fertility."
+ },
+ {
+  "number": 6,
+  "question": "The gestation period of a cow is about",
+  "options": [
+   "3 months",
+   "12 months",
+   "5 months",
+   "9 months"
+  ],
+  "answer": "D",
+  "explanation": "It is about 283 days."
+ },
+ {
+  "number": 7,
+  "question": "Which of these animals is a ruminant?",
+  "options": [
+   "Rabbit",
+   "Goat",
+   "Pig",
+   "Fowl"
+  ],
+  "answer": "B",
+  "explanation": "Ruminants have a four-chambered stomach."
+ },
+ {
+  "number": 8,
+  "question": "Newcastle disease affects",
+  "options": [
+   "poultry",
+   "sheep",
+   "pigs",
+   "cattle"
+  ],
+  "answer": "A",
+  "explanation": "It is a viral disease controlled by vaccination."
+ },
+ {
+  "number": 9,
+  "question": "Cassava is commonly propagated by",
+  "options": [
+   "suckers",
+   "stem cuttings",
+   "seeds",
+   "bulbs"
+  ],
+  "answer": "B",
+  "explanation": "Plantain is propagated by suckers."
+ },
+ {
+  "number": 10,
+  "question": "The first milk produced after birth is",
+  "options": [
+   "whey",
+   "colostrum",
+   "casein",
+   "lactose"
+  ],
+  "answer": "B",
+  "explanation": "It is rich in antibodies."
+ }
+]

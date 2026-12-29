@@ -1,3 +1,51 @@
+# UTME Test Prep
+
+Past questions, timed mock tests and revision notes for UTME candidates. It is a web app that installs on Android from Chrome ("Add to Home screen") and works offline once questions are saved.
+
+## Run it
+
+Needs Node.js 22.13 or newer. There is nothing to install.
+
+```
+cp .env.example .env
+npm start          # http://localhost:3000
+npm test
+```
+
+## Add past questions
+
+The bundled questions are **original practice questions, not real JAMB papers**. They appear as "Practice 1" and "Practice 2" in the year picker.
+
+1. Fill a spreadsheet laid out like `docs/questions-template.csv` and save it as CSV (UTF-8). One file may hold many subjects and years.
+2. Run `npm run import -- yourfile.csv`. Mistakes are listed by row and nothing is saved from a file that has any.
+3. Restart the server. Each year appears in the picker, newest first.
+
+Importing a year again replaces it. Put diagrams in `public/images/` and give their address (such as `/images/physics-2020-1.png`) in the `image` column. Notes are in `content/notes.json`.
+
+## Settings (`.env`)
+
+| Setting | Meaning |
+| --- | --- |
+| `PAYWALL` | `off` opens every subject. `on` leaves only the first two English papers free. |
+| `PRICE_NAIRA` | One-time price for English and three other subjects. |
+| `PAYSTACK_SECRET_KEY` | Turns on real payments. Set the Paystack webhook to `<APP_URL>/api/pay/webhook`. |
+| `DEMO_PAYMENTS` | `1` pretends every payment succeeds. For local trials only. |
+| `APP_URL` | Public address. It must be `https://` when live, or phones will not install the app or work offline. |
+| `ABOUT_*` | Name and contacts shown in the About box. |
+
+Accounts and payments are stored in `data/app.db` (SQLite). Back it up. If a user forgets a password, run `npm run reset-password -- <username>`.
+
+## Layout
+
+- `server/`: accounts, payments, question access
+- `public/`: the app
+- `content/`: questions and notes
+- `scripts/`: CSV import and password reset
+
+## Original design notes
+
+The screen design is in `Jamb App UI.png`.
+
 the first activity goes to four buttons. The notes option is open to all users, the take test.view questions option goes to a subject menu. Clicking any subject prompts a year picker alert dialog box.The user picks a year and the questions load.
 if it's for take mock test after picking the year, the User arrives at another activity with with a "Your time starts in 3, 2, 1 Now!" and then loads the test activity with the timer. The show results toggle button on the menu  bar is hidden while the count down timer replaces it. At the time gets to five minutes to turn red. As it gets to one minut it starts blinking as it counts down.
 

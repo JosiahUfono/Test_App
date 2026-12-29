@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "A market with only one seller is a",
+  "options": [
+   "duopoly",
+   "monopsony",
+   "monopoly",
+   "oligopoly"
+  ],
+  "answer": "C",
+  "explanation": "A monopsony has only one buyer."
+ },
+ {
+  "number": 2,
+  "question": "Which tax is an example of direct taxation?",
+  "options": [
+   "Personal income tax",
+   "Value added tax",
+   "Excise duty",
+   "Import duty"
+  ],
+  "answer": "A",
+  "explanation": "Direct taxes are levied on income or wealth."
+ },
+ {
+  "number": 3,
+  "question": "Gross domestic product measures the value of goods and services produced",
+  "options": [
+   "by citizens abroad only",
+   "for export only",
+   "by government only",
+   "within a country in a given period"
+  ],
+  "answer": "D",
+  "explanation": "Net income from abroad is added to obtain GNP."
+ },
+ {
+  "number": 4,
+  "question": "A country has a favourable balance of trade when",
+  "options": [
+   "exports equal imports",
+   "imports exceed exports",
+   "its currency is devalued",
+   "exports exceed imports"
+  ],
+  "answer": "D",
+  "explanation": "The balance of trade compares visible exports with visible imports."
+ },
+ {
+  "number": 5,
+  "question": "The law of diminishing returns applies in",
+  "options": [
+   "the long run only",
+   "the short run",
+   "all periods equally",
+   "wartime only"
+  ],
+  "answer": "B",
+  "explanation": "At least one factor must be fixed."
+ },
+ {
+  "number": 6,
+  "question": "ECOWAS was established in",
+  "options": [
+   "1963",
+   "1975",
+   "1960",
+   "1999"
+  ],
+  "answer": "B",
+  "explanation": "The Treaty of Lagos was signed on 28 May 1975."
+ },
+ {
+  "number": 7,
+  "question": "A minimum price fixed above the equilibrium price will lead to",
+  "options": [
+   "higher demand",
+   "surplus",
+   "shortage",
+   "no change"
+  ],
+  "answer": "B",
+  "explanation": "Quantity supplied exceeds quantity demanded."
+ },
+ {
+  "number": 8,
+  "question": "Which of these is a feature of a capitalist economy?",
+  "options": [
+   "State ownership of all industries",
+   "Central planning of all production",
+   "Private ownership of resources",
+   "Absence of profit motive"
+  ],
+  "answer": "C",
+  "explanation": "Prices and profit guide decisions."
+ },
+ {
+  "number": 9,
+  "question": "Division of labour is limited mainly by the",
+  "options": [
+   "level of taxation",
+   "location of the bank",
+   "size of the market",
+   "age of workers"
+  ],
+  "answer": "C",
+  "explanation": "There must be enough demand to absorb the larger output."
+ },
+ {
+  "number": 10,
+  "question": "Unemployment of farm workers between harvests is",
+  "options": [
+   "seasonal",
+   "frictional",
+   "structural",
+   "voluntary"
+  ],
+  "answer": "A",
+  "explanation": "It follows a regular yearly pattern."
+ }
+]

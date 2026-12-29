@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "In football, how many players does each team field at the start of a match?",
+  "options": [
+   "10",
+   "7",
+   "12",
+   "11"
+  ],
+  "answer": "D",
+  "explanation": "This includes the goalkeeper."
+ },
+ {
+  "number": 2,
+  "question": "Cardiovascular endurance is best developed by",
+  "options": [
+   "weight lifting",
+   "long-distance running",
+   "chess",
+   "stretching"
+  ],
+  "answer": "B",
+  "explanation": "It requires sustained activity that raises the heart rate."
+ },
+ {
+  "number": 3,
+  "question": "Which component of fitness is the ability to move joints through a full range?",
+  "options": [
+   "Flexibility",
+   "Agility",
+   "Power",
+   "Speed"
+  ],
+  "answer": "A",
+  "explanation": "Stretching improves flexibility."
+ },
+ {
+  "number": 4,
+  "question": "Which organ is most damaged by long-term heavy alcohol use?",
+  "options": [
+   "Liver",
+   "Ear",
+   "Lung",
+   "Skin"
+  ],
+  "answer": "A",
+  "explanation": "It can lead to cirrhosis."
+ },
+ {
+  "number": 5,
+  "question": "Smoking is a major cause of",
+  "options": [
+   "lung cancer",
+   "goitre",
+   "cholera",
+   "malaria"
+  ],
+  "answer": "A",
+  "explanation": "Tobacco smoke contains many cancer-causing chemicals."
+ },
+ {
+  "number": 6,
+  "question": "Which method is used to stop severe bleeding first?",
+  "options": [
+   "Applying powder",
+   "Leaving it open to dry",
+   "Washing with hot water",
+   "Direct pressure on the wound"
+  ],
+  "answer": "D",
+  "explanation": "Press firmly with a clean cloth."
+ },
+ {
+  "number": 7,
+  "question": "Exclusive breastfeeding is recommended for the first",
+  "options": [
+   "24 months",
+   "2 months",
+   "12 months",
+   "6 months"
+  ],
+  "answer": "D",
+  "explanation": "This is the World Health Organization's advice."
+ },
+ {
+  "number": 8,
+  "question": "Oral rehydration solution is given to treat",
+  "options": [
+   "broken bones",
+   "skin rash",
+   "dehydration from diarrhoea",
+   "high blood pressure"
+  ],
+  "answer": "C",
+  "explanation": "It replaces lost water and salts."
+ },
+ {
+  "number": 9,
+  "question": "The bone that protects the brain is the",
+  "options": [
+   "femur",
+   "sternum",
+   "scapula",
+   "cranium"
+  ],
+  "answer": "D",
+  "explanation": "It is part of the skull."
+ },
+ {
+  "number": 10,
+  "question": "How long is one lap of a standard athletics track in lane one?",
+  "options": [
+   "200 m",
+   "1,000 m",
+   "800 m",
+   "400 m"
+  ],
+  "answer": "D",
+  "explanation": "The 800 m race is two laps."
+ }
+]

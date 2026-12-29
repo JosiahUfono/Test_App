@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Which organelle is the main site of aerobic respiration?",
+  "options": [
+   "Mitochondrion",
+   "Nucleolus",
+   "Ribosome",
+   "Golgi body"
+  ],
+  "answer": "A",
+  "explanation": "Mitochondria release energy as ATP."
+ },
+ {
+  "number": 2,
+  "question": "Which part of a plant cell is absent from an animal cell?",
+  "options": [
+   "Cellulose cell wall",
+   "Cytoplasm",
+   "Cell membrane",
+   "Nucleus"
+  ],
+  "answer": "A",
+  "explanation": "Animal cells have no cell wall."
+ },
+ {
+  "number": 3,
+  "question": "The movement of water through a semi-permeable membrane is called",
+  "options": [
+   "transpiration",
+   "plasmolysis",
+   "osmosis",
+   "active transport"
+  ],
+  "answer": "C",
+  "explanation": "Osmosis is the movement of water from a dilute to a more concentrated solution."
+ },
+ {
+  "number": 4,
+  "question": "Which blood component is mainly responsible for clotting?",
+  "options": [
+   "Lymphocytes",
+   "Red blood cells",
+   "Plasma glucose",
+   "Platelets"
+  ],
+  "answer": "D",
+  "explanation": "Platelets start the clotting process."
+ },
+ {
+  "number": 5,
+  "question": "Malaria is caused by",
+  "options": [
+   "Anopheles mosquito",
+   "Trypanosoma",
+   "Plasmodium",
+   "Entamoeba"
+  ],
+  "answer": "C",
+  "explanation": "The mosquito is only the vector; Plasmodium is the parasite."
+ },
+ {
+  "number": 6,
+  "question": "Which gas is taken in by green plants during photosynthesis?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "answer": "D",
+  "explanation": "Carbon dioxide and water form glucose and oxygen."
+ },
+ {
+  "number": 7,
+  "question": "In a cross between two heterozygous tall pea plants (Tt), the expected phenotypic ratio is",
+  "options": [
+   "all tall",
+   "1 tall : 1 short",
+   "3 tall : 1 short",
+   "1 tall : 3 short"
+  ],
+  "answer": "C",
+  "explanation": "Offspring are TT, 2Tt and tt."
+ },
+ {
+  "number": 8,
+  "question": "Which organ produces insulin?",
+  "options": [
+   "Spleen",
+   "Liver",
+   "Pancreas",
+   "Kidney"
+  ],
+  "answer": "C",
+  "explanation": "Insulin is secreted by the islets of Langerhans."
+ },
+ {
+  "number": 9,
+  "question": "In a food chain, green plants are",
+  "options": [
+   "primary consumers",
+   "producers",
+   "decomposers",
+   "secondary consumers"
+  ],
+  "answer": "B",
+  "explanation": "They make their own food by photosynthesis."
+ },
+ {
+  "number": 10,
+  "question": "The functional unit of the kidney is the",
+  "options": [
+   "neurone",
+   "villus",
+   "nephron",
+   "alveolus"
+  ],
+  "answer": "C",
+  "explanation": "Each kidney contains about a million nephrons."
+ }
+]

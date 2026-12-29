@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "What is the number of neutrons in ²³₁₁Na?",
+  "options": [
+   "34",
+   "11",
+   "12",
+   "23"
+  ],
+  "answer": "C",
+  "explanation": "Mass number − atomic number = 23 − 11."
+ },
+ {
+  "number": 2,
+  "question": "The pH of a neutral solution at 25 °C is",
+  "options": [
+   "7",
+   "0",
+   "1",
+   "14"
+  ],
+  "answer": "A",
+  "explanation": "Values below 7 are acidic and above 7 are alkaline."
+ },
+ {
+  "number": 3,
+  "question": "Which type of bond is found in sodium chloride?",
+  "options": [
+   "Hydrogen",
+   "Covalent",
+   "Metallic",
+   "Ionic"
+  ],
+  "answer": "D",
+  "explanation": "Sodium transfers an electron to chlorine."
+ },
+ {
+  "number": 4,
+  "question": "What is the molar mass of CaCO₃? (Ca = 40, C = 12, O = 16)",
+  "options": [
+   "100 g/mol",
+   "116 g/mol",
+   "84 g/mol",
+   "68 g/mol"
+  ],
+  "answer": "A",
+  "explanation": "40 + 12 + 48 = 100."
+ },
+ {
+  "number": 5,
+  "question": "Which gas turns lime water milky?",
+  "options": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Ammonia",
+   "Hydrogen"
+  ],
+  "answer": "B",
+  "explanation": "A white precipitate of calcium carbonate forms."
+ },
+ {
+  "number": 6,
+  "question": "Elements in the same group of the periodic table have the same number of",
+  "options": [
+   "protons",
+   "neutrons",
+   "electron shells",
+   "valence electrons"
+  ],
+  "answer": "D",
+  "explanation": "This gives them similar chemical properties."
+ },
+ {
+  "number": 7,
+  "question": "The general formula of the alkanes is",
+  "options": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₋₂",
+   "CₙH₂ₙ₊₂",
+   "CₙHₙ"
+  ],
+  "answer": "C",
+  "explanation": "Alkenes are CₙH₂ₙ and alkynes are CₙH₂ₙ₋₂."
+ },
+ {
+  "number": 8,
+  "question": "Oxidation can be defined as",
+  "options": [
+   "loss of oxygen",
+   "loss of electrons",
+   "gain of electrons",
+   "gain of hydrogen"
+  ],
+  "answer": "B",
+  "explanation": "Reduction is the gain of electrons."
+ },
+ {
+  "number": 9,
+  "question": "Which method best separates a mixture of ethanol and water?",
+  "options": [
+   "Decantation",
+   "Sublimation",
+   "Fractional distillation",
+   "Filtration"
+  ],
+  "answer": "C",
+  "explanation": "They are miscible liquids with different boiling points."
+ },
+ {
+  "number": 10,
+  "question": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure. This is",
+  "options": [
+   "Graham's law",
+   "Charles's law",
+   "Dalton's law",
+   "Boyle's law"
+  ],
+  "answer": "D",
+  "explanation": "PV is constant at a fixed temperature."
+ }
+]

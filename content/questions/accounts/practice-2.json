@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "A discount given for prompt payment is",
+  "options": [
+   "quantity discount",
+   "seasonal discount",
+   "trade discount",
+   "cash discount"
+  ],
+  "answer": "D",
+  "explanation": "Trade discount is deducted from the list price instead."
+ },
+ {
+  "number": 2,
+  "question": "A bank reconciliation statement compares the bank statement with the",
+  "options": [
+   "sales ledger",
+   "journal proper",
+   "petty cash book",
+   "cash book"
+  ],
+  "answer": "D",
+  "explanation": "It explains differences such as unpresented cheques."
+ },
+ {
+  "number": 3,
+  "question": "The imprest system is used in keeping the",
+  "options": [
+   "balance sheet",
+   "general ledger",
+   "sales journal",
+   "petty cash book"
+  ],
+  "answer": "D",
+  "explanation": "A fixed float is restored at the end of each period."
+ },
+ {
+  "number": 4,
+  "question": "Omitting a transaction completely from the books is an error of",
+  "options": [
+   "omission",
+   "principle",
+   "commission",
+   "compensation"
+  ],
+  "answer": "A",
+  "explanation": "The trial balance would still agree."
+ },
+ {
+  "number": 5,
+  "question": "Which account shows the financial result of a non-profit organisation?",
+  "options": [
+   "Appropriation account",
+   "Trading account",
+   "Income and expenditure account",
+   "Manufacturing account"
+  ],
+  "answer": "C",
+  "explanation": "Its balance is called a surplus or deficit."
+ },
+ {
+  "number": 6,
+  "question": "In a manufacturing account, prime cost is the total of direct materials, direct labour and",
+  "options": [
+   "selling expenses",
+   "direct expenses",
+   "office expenses",
+   "factory overheads"
+  ],
+  "answer": "B",
+  "explanation": "Adding factory overheads gives production cost."
+ },
+ {
+  "number": 7,
+  "question": "Where there is no partnership agreement, profits are shared",
+  "options": [
+   "according to age",
+   "equally",
+   "by the senior partner",
+   "according to capital"
+  ],
+  "answer": "B",
+  "explanation": "This is the rule under the Partnership Act."
+ },
+ {
+  "number": 8,
+  "question": "The concept that a business is separate from its owner is the",
+  "options": [
+   "money measurement concept",
+   "going concern concept",
+   "matching concept",
+   "business entity concept"
+  ],
+  "answer": "D",
+  "explanation": "It is why the owner's capital is shown as owed by the business."
+ },
+ {
+  "number": 9,
+  "question": "Working capital is",
+  "options": [
+   "fixed assets less capital",
+   "current assets less current liabilities",
+   "total assets",
+   "capital plus profit"
+  ],
+  "answer": "B",
+  "explanation": "It measures the ability to meet short-term debts."
+ },
+ {
+  "number": 10,
+  "question": "The owners of a limited liability company are its",
+  "options": [
+   "creditors",
+   "auditors",
+   "shareholders",
+   "directors"
+  ],
+  "answer": "C",
+  "explanation": "Directors manage the company for the shareholders."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Which of these is a vector quantity?",
+  "options": [
+   "Temperature",
+   "Mass",
+   "Velocity",
+   "Energy"
+  ],
+  "answer": "C",
+  "explanation": "A vector has both magnitude and direction."
+ },
+ {
+  "number": 2,
+  "question": "A car accelerates uniformly from rest to 20 m/s in 5 s. Its acceleration is",
+  "options": [
+   "25 m/s²",
+   "4 m/s²",
+   "0.25 m/s²",
+   "100 m/s²"
+  ],
+  "answer": "B",
+  "explanation": "a = (20 − 0)/5 = 4."
+ },
+ {
+  "number": 3,
+  "question": "What force gives a 3 kg body an acceleration of 2 m/s²?",
+  "options": [
+   "6 N",
+   "0.67 N",
+   "5 N",
+   "1.5 N"
+  ],
+  "answer": "A",
+  "explanation": "F = ma = 3 × 2."
+ },
+ {
+  "number": 4,
+  "question": "The SI unit of power is the",
+  "options": [
+   "pascal",
+   "newton",
+   "joule",
+   "watt"
+  ],
+  "answer": "D",
+  "explanation": "One watt is one joule per second."
+ },
+ {
+  "number": 5,
+  "question": "A current of 2 A flows through a 6 Ω resistor. The potential difference across it is",
+  "options": [
+   "8 V",
+   "12 V",
+   "0.33 V",
+   "3 V"
+  ],
+  "answer": "B",
+  "explanation": "V = IR = 2 × 6."
+ },
+ {
+  "number": 6,
+  "question": "Two 4 Ω resistors are connected in parallel. Their combined resistance is",
+  "options": [
+   "16 Ω",
+   "2 Ω",
+   "8 Ω",
+   "4 Ω"
+  ],
+  "answer": "B",
+  "explanation": "For equal resistors in parallel, R/2 = 2."
+ },
+ {
+  "number": 7,
+  "question": "Heat transfer through a vacuum takes place by",
+  "options": [
+   "conduction",
+   "evaporation",
+   "convection",
+   "radiation"
+  ],
+  "answer": "D",
+  "explanation": "Electromagnetic waves need no medium."
+ },
+ {
+  "number": 8,
+  "question": "A wave has frequency 50 Hz and wavelength 4 m. Its speed is",
+  "options": [
+   "54 m/s",
+   "0.08 m/s",
+   "12.5 m/s",
+   "200 m/s"
+  ],
+  "answer": "D",
+  "explanation": "v = fλ = 50 × 4."
+ },
+ {
+  "number": 9,
+  "question": "Which electromagnetic wave has the highest frequency?",
+  "options": [
+   "Infrared",
+   "Visible light",
+   "Gamma rays",
+   "Radio waves"
+  ],
+  "answer": "C",
+  "explanation": "Gamma rays also have the shortest wavelength."
+ },
+ {
+  "number": 10,
+  "question": "The image formed by a plane mirror is",
+  "options": [
+   "virtual and inverted",
+   "real and inverted",
+   "virtual and erect",
+   "real and erect"
+  ],
+  "answer": "C",
+  "explanation": "It is also the same size as the object."
+ }
+]

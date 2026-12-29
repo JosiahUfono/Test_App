@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "A four-line stanza is called a",
+  "options": [
+   "quatrain",
+   "octave",
+   "couplet",
+   "sestet"
+  ],
+  "answer": "A",
+  "explanation": "A couplet has two lines."
+ },
+ {
+  "number": 2,
+  "question": "The time and place in which a story happens is its",
+  "options": [
+   "theme",
+   "plot",
+   "tone",
+   "setting"
+  ],
+  "answer": "D",
+  "explanation": "It may include the social background."
+ },
+ {
+  "number": 3,
+  "question": "\"Bitter sweet\" and \"living death\" are examples of",
+  "options": [
+   "pun",
+   "allusion",
+   "metonymy",
+   "oxymoron"
+  ],
+  "answer": "D",
+  "explanation": "Two contradictory words are placed together."
+ },
+ {
+  "number": 4,
+  "question": "When the audience knows something a character does not, it is",
+  "options": [
+   "flashback",
+   "suspense",
+   "dramatic irony",
+   "verbal irony"
+  ],
+  "answer": "C",
+  "explanation": "It often creates tension."
+ },
+ {
+  "number": 5,
+  "question": "A poem that mourns the dead is",
+  "options": [
+   "an epic",
+   "a lyric",
+   "an elegy",
+   "an ode"
+  ],
+  "answer": "C",
+  "explanation": "It is also called a dirge when sung at a funeral."
+ },
+ {
+  "number": 6,
+  "question": "A story told by a character using \"I\" has a",
+  "options": [
+   "first-person narrator",
+   "third-person narrator",
+   "second-person narrator",
+   "omniscient narrator"
+  ],
+  "answer": "A",
+  "explanation": "The narrator takes part in the story."
+ },
+ {
+  "number": 7,
+  "question": "Work that ridicules human folly in order to correct it is",
+  "options": [
+   "tragedy",
+   "satire",
+   "epic",
+   "romance"
+  ],
+  "answer": "B",
+  "explanation": "Animal Farm is an example."
+ },
+ {
+  "number": 8,
+  "question": "The author of Animal Farm is",
+  "options": [
+   "George Orwell",
+   "Thomas Hardy",
+   "William Golding",
+   "Charles Dickens"
+  ],
+  "answer": "A",
+  "explanation": "It was published in 1945."
+ },
+ {
+  "number": 9,
+  "question": "\"Buzz\", \"hiss\" and \"bang\" are examples of",
+  "options": [
+   "euphemism",
+   "alliteration",
+   "apostrophe",
+   "onomatopoeia"
+  ],
+  "answer": "D",
+  "explanation": "The words imitate the sounds they name."
+ },
+ {
+  "number": 10,
+  "question": "The turning point of greatest tension in a plot is the",
+  "options": [
+   "denouement",
+   "prologue",
+   "exposition",
+   "climax"
+  ],
+  "answer": "D",
+  "explanation": "The denouement is the final resolution."
+ }
+]

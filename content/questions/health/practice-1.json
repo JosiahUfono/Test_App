@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Which nutrient is the body's main source of energy?",
+  "options": [
+   "Minerals",
+   "Water",
+   "Carbohydrates",
+   "Vitamins"
+  ],
+  "answer": "C",
+  "explanation": "Rice, yam and bread are rich in carbohydrates."
+ },
+ {
+  "number": 2,
+  "question": "A deficiency of iron in the diet leads to",
+  "options": [
+   "goitre",
+   "scurvy",
+   "rickets",
+   "anaemia"
+  ],
+  "answer": "D",
+  "explanation": "Iron is needed to make haemoglobin."
+ },
+ {
+  "number": 3,
+  "question": "Which of these diseases is spread by contaminated water?",
+  "options": [
+   "Cholera",
+   "Tetanus",
+   "Asthma",
+   "Malaria"
+  ],
+  "answer": "A",
+  "explanation": "Safe water and good sanitation prevent it."
+ },
+ {
+  "number": 4,
+  "question": "The first step for a rescuer at an accident scene is to",
+  "options": [
+   "make sure the scene is safe",
+   "move the victim at once",
+   "give water",
+   "take photographs"
+  ],
+  "answer": "A",
+  "explanation": "A rescuer who is injured cannot help anyone."
+ },
+ {
+  "number": 5,
+  "question": "Which of these is a communicable disease?",
+  "options": [
+   "Hypertension",
+   "Cancer",
+   "Diabetes",
+   "Tuberculosis"
+  ],
+  "answer": "D",
+  "explanation": "It spreads from person to person through the air."
+ },
+ {
+  "number": 6,
+  "question": "A sprain is an injury to a",
+  "options": [
+   "nerve",
+   "bone",
+   "ligament",
+   "muscle"
+  ],
+  "answer": "C",
+  "explanation": "An injury to a muscle or tendon is a strain."
+ },
+ {
+  "number": 7,
+  "question": "Which food is a rich source of protein?",
+  "options": [
+   "Cassava",
+   "Palm oil",
+   "Beans",
+   "Sugar"
+  ],
+  "answer": "C",
+  "explanation": "Proteins are needed for growth and repair."
+ },
+ {
+  "number": 8,
+  "question": "Immunisation protects the body by",
+  "options": [
+   "supplying vitamins",
+   "increasing blood pressure",
+   "killing all bacteria",
+   "stimulating the production of antibodies"
+  ],
+  "answer": "D",
+  "explanation": "The body then responds quickly to later infection."
+ },
+ {
+  "number": 9,
+  "question": "The best way to prevent the spread of germs by hand is",
+  "options": [
+   "rinsing with cold water only",
+   "wearing long sleeves",
+   "wiping with a cloth",
+   "washing with soap and water"
+  ],
+  "answer": "D",
+  "explanation": "Soap helps lift germs from the skin."
+ },
+ {
+  "number": 10,
+  "question": "HIV attacks mainly the",
+  "options": [
+   "immune system",
+   "digestive system",
+   "urinary system",
+   "skeletal system"
+  ],
+  "answer": "A",
+  "explanation": "It destroys white blood cells that fight infection."
+ }
+]

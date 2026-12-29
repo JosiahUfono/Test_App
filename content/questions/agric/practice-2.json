@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Keeping crops and livestock on the same farm is",
+  "options": [
+   "intercropping",
+   "ranching",
+   "mixed farming",
+   "mixed cropping"
+  ],
+  "answer": "C",
+  "explanation": "Mixed cropping involves only crops."
+ },
+ {
+  "number": 2,
+  "question": "Which implement is used for primary tillage?",
+  "options": [
+   "Plough",
+   "Planter",
+   "Harrow",
+   "Ridger"
+  ],
+  "answer": "A",
+  "explanation": "Harrowing breaks the clods afterwards."
+ },
+ {
+  "number": 3,
+  "question": "The rearing of bees is known as",
+  "options": [
+   "aquaculture",
+   "sericulture",
+   "horticulture",
+   "apiculture"
+  ],
+  "answer": "D",
+  "explanation": "Aquaculture is the rearing of fish and other aquatic organisms."
+ },
+ {
+  "number": 4,
+  "question": "Lime is applied to soil in order to",
+  "options": [
+   "kill weeds",
+   "add nitrogen",
+   "reduce acidity",
+   "increase acidity"
+  ],
+  "answer": "C",
+  "explanation": "It raises the soil pH."
+ },
+ {
+  "number": 5,
+  "question": "Which of these is a cash crop in southern Nigeria?",
+  "options": [
+   "Cocoa",
+   "Millet",
+   "Sorghum",
+   "Acha"
+  ],
+  "answer": "A",
+  "explanation": "Cocoa is grown mainly for export."
+ },
+ {
+  "number": 6,
+  "question": "Mulching helps to",
+  "options": [
+   "harden the soil",
+   "increase evaporation",
+   "spread weeds",
+   "conserve soil moisture"
+  ],
+  "answer": "D",
+  "explanation": "It also moderates soil temperature."
+ },
+ {
+  "number": 7,
+  "question": "An adult male pig kept for breeding is a",
+  "options": [
+   "boar",
+   "gilt",
+   "sow",
+   "barrow"
+  ],
+  "answer": "A",
+  "explanation": "A sow is an adult female."
+ },
+ {
+  "number": 8,
+  "question": "The removal of top soil by wind or water is",
+  "options": [
+   "erosion",
+   "leaching",
+   "compaction",
+   "weathering"
+  ],
+  "answer": "A",
+  "explanation": "Cover crops help to prevent it."
+ },
+ {
+  "number": 9,
+  "question": "Which pest attacks stored grain?",
+  "options": [
+   "Weevil",
+   "Grasshopper",
+   "Stem borer",
+   "Mealybug"
+  ],
+  "answer": "A",
+  "explanation": "Grain must be well dried before storage."
+ },
+ {
+  "number": 10,
+  "question": "The land tenure system that gives ownership to the whole community is",
+  "options": [
+   "rental",
+   "freehold",
+   "communal",
+   "leasehold"
+  ],
+  "answer": "C",
+  "explanation": "It can limit long-term investment by individuals."
+ }
+]

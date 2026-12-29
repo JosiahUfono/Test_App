@@ -1,0 +1,242 @@
+[
+ {
+  "number": 1,
+  "question": "Choose the word nearest in meaning to the capitalised word: The medicine will ALLEVIATE the pain.",
+  "options": [
+   "prevent",
+   "worsen",
+   "cause",
+   "relieve"
+  ],
+  "answer": "D",
+  "explanation": "To alleviate is to make less severe."
+ },
+ {
+  "number": 2,
+  "question": "Choose the word nearest in meaning to the capitalised word: He is a METICULOUS worker.",
+  "options": [
+   "careful",
+   "friendly",
+   "lazy",
+   "fast"
+  ],
+  "answer": "A",
+  "explanation": "Meticulous means paying great attention to detail."
+ },
+ {
+  "number": 3,
+  "question": "Choose the word opposite in meaning to the capitalised word: The old bridge is still RIGID.",
+  "options": [
+   "stiff",
+   "strong",
+   "narrow",
+   "flexible"
+  ],
+  "answer": "D",
+  "explanation": "Rigid means unable to bend."
+ },
+ {
+  "number": 4,
+  "question": "Choose the word opposite in meaning to the capitalised word: The judge was IMPARTIAL.",
+  "options": [
+   "strict",
+   "biased",
+   "fair",
+   "learned"
+  ],
+  "answer": "B",
+  "explanation": "Impartial means not favouring any side."
+ },
+ {
+  "number": 5,
+  "question": "Choose the word opposite in meaning to the capitalised word: They took a TEMPORARY shelter.",
+  "options": [
+   "brief",
+   "crowded",
+   "cheap",
+   "permanent"
+  ],
+  "answer": "D",
+  "explanation": "Temporary means lasting a short time."
+ },
+ {
+  "number": 6,
+  "question": "Complete the sentence: Each of the candidates ____ given a number.",
+  "options": [
+   "were",
+   "are",
+   "was",
+   "have been"
+  ],
+  "answer": "C",
+  "explanation": "\"Each\" is singular and takes a singular verb."
+ },
+ {
+  "number": 7,
+  "question": "Complete the sentence: By the time the police arrived, the thieves ____.",
+  "options": [
+   "are escaping",
+   "had escaped",
+   "have escaped",
+   "escape"
+  ],
+  "answer": "B",
+  "explanation": "The past perfect shows the earlier of two past events."
+ },
+ {
+  "number": 8,
+  "question": "Complete the sentence: You ought to have come yesterday, ____?",
+  "options": [
+   "didn't you",
+   "isn't it",
+   "haven't you",
+   "oughtn't you"
+  ],
+  "answer": "D",
+  "explanation": "The question tag repeats the auxiliary \"ought\" in the negative."
+ },
+ {
+  "number": 9,
+  "question": "Complete the sentence: The new manager is different ____ the former one.",
+  "options": [
+   "with",
+   "by",
+   "against",
+   "from"
+  ],
+  "answer": "D",
+  "explanation": "The standard preposition is \"different from\"."
+ },
+ {
+  "number": 10,
+  "question": "Complete the sentence: I look forward to ____ from you.",
+  "options": [
+   "hear",
+   "be hearing",
+   "hearing",
+   "heard"
+  ],
+  "answer": "C",
+  "explanation": "Here \"to\" is a preposition, so it takes the -ing form."
+ },
+ {
+  "number": 11,
+  "question": "Complete the sentence: He is ____ honest man.",
+  "options": [
+   "the",
+   "a",
+   "no article",
+   "an"
+  ],
+  "answer": "D",
+  "explanation": "Honest begins with a vowel sound because the h is silent."
+ },
+ {
+  "number": 12,
+  "question": "Complete the sentence: Of the two sisters, Amina is the ____.",
+  "options": [
+   "taller",
+   "tallest",
+   "more taller",
+   "most tall"
+  ],
+  "answer": "A",
+  "explanation": "The comparative is used when two things are compared."
+ },
+ {
+  "number": 13,
+  "question": "Complete the sentence: The players ran out of energy, so the coach called ____ the training.",
+  "options": [
+   "up",
+   "in",
+   "off",
+   "for"
+  ],
+  "answer": "C",
+  "explanation": "To call off is to cancel or end."
+ },
+ {
+  "number": 14,
+  "question": "What does this sentence mean? \"The project is a white elephant.\"",
+  "options": [
+   "It is costly but of little use",
+   "It is nearly finished",
+   "It is very large",
+   "It is attractive"
+  ],
+  "answer": "A",
+  "explanation": "A white elephant is an expensive possession with little value."
+ },
+ {
+  "number": 15,
+  "question": "What does this sentence mean? \"He turned a deaf ear to my advice.\"",
+  "options": [
+   "He misunderstood me",
+   "He did not hear me",
+   "He ignored my advice",
+   "He accepted my advice"
+  ],
+  "answer": "C",
+  "explanation": "To turn a deaf ear is to refuse to listen."
+ },
+ {
+  "number": 16,
+  "question": "Choose the correct reported form of: \"I am tired,\" she said.",
+  "options": [
+   "She said that she was tired",
+   "She said that I am tired",
+   "She said that she is been tired",
+   "She said that I was tired"
+  ],
+  "answer": "A",
+  "explanation": "The pronoun changes and the present tense shifts to the past."
+ },
+ {
+  "number": 17,
+  "question": "Choose the correct passive form of: \"The dog chased the thief.\"",
+  "options": [
+   "The thief has chased the dog",
+   "The thief is chased by the dog",
+   "The thief was chased by the dog",
+   "The thief had been chasing the dog"
+  ],
+  "answer": "C",
+  "explanation": "Simple past active becomes was/were + past participle."
+ },
+ {
+  "number": 18,
+  "question": "Choose the word in which the letter b is silent.",
+  "options": [
+   "cable",
+   "doubt",
+   "table",
+   "rubber"
+  ],
+  "answer": "B",
+  "explanation": "The b in doubt is not pronounced."
+ },
+ {
+  "number": 19,
+  "question": "Choose the word with the same consonant sound as the first sound in CHORUS.",
+  "options": [
+   "church",
+   "chef",
+   "king",
+   "shoe"
+  ],
+  "answer": "C",
+  "explanation": "Chorus begins with /k/, like king."
+ },
+ {
+  "number": 20,
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "occurence",
+   "occurrence",
+   "occurrance",
+   "ocurrence"
+  ],
+  "answer": "B",
+  "explanation": "Occurrence has double c, double r and ends in -ence."
+ }
+]

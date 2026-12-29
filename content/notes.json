@@ -1,0 +1,311 @@
+{
+ "english": [
+  {
+   "title": "Concord",
+   "points": [
+    "Singular subjects take singular verbs: \"Each of the boys is here\".",
+    "With \"neither… nor\" and \"either… or\", the verb agrees with the nearer subject.",
+    "News, furniture and information are uncountable and take singular verbs."
+   ]
+  },
+  {
+   "title": "Conditionals",
+   "points": [
+    "Likely: If it rains, we will stay.",
+    "Unreal present: If I were rich, I would travel.",
+    "Unreal past: If she had studied, she would have passed."
+   ]
+  },
+  {
+   "title": "Oral English",
+   "points": [
+    "Long and short vowels change meaning: sheep and ship.",
+    "Silent letters: b in doubt, k in knee, p in receipt.",
+    "Two-syllable nouns are often stressed on the first syllable: TAble."
+   ]
+  }
+ ],
+ "mathematics": [
+  {
+   "title": "Indices and logarithms",
+   "points": [
+    "aᵐ × aⁿ = aᵐ⁺ⁿ and aᵐ ÷ aⁿ = aᵐ⁻ⁿ.",
+    "a⁰ = 1 when a is not 0.",
+    "log(xy) = log x + log y, and log(x/y) = log x − log y."
+   ]
+  },
+  {
+   "title": "Quadratic equations",
+   "points": [
+    "For ax² + bx + c = 0, x = (−b ± √(b² − 4ac)) / 2a.",
+    "Sum of roots = −b/a and product of roots = c/a."
+   ]
+  },
+  {
+   "title": "Mensuration",
+   "points": [
+    "Circle: area πr², circumference 2πr.",
+    "Cylinder: volume πr²h.",
+    "Sum of interior angles of an n-sided polygon: (n − 2) × 180°."
+   ]
+  }
+ ],
+ "biology": [
+  {
+   "title": "The cell",
+   "points": [
+    "Plant cells have a cellulose wall, chloroplasts and a large vacuole.",
+    "Mitochondria release energy; ribosomes make proteins.",
+    "Osmosis moves water; diffusion moves particles down a concentration gradient."
+   ]
+  },
+  {
+   "title": "Genetics",
+   "points": [
+    "A dominant gene hides a recessive one in a heterozygote.",
+    "Tt × Tt gives 3 : 1 in appearance and 1 : 2 : 1 in genotype.",
+    "Sex-linked traits are carried on the X chromosome."
+   ]
+  },
+  {
+   "title": "Ecology",
+   "points": [
+    "Producers → primary consumers → secondary consumers.",
+    "Energy is lost at each feeding level.",
+    "Mutualism benefits both partners; parasitism harms the host."
+   ]
+  }
+ ],
+ "chemistry": [
+  {
+   "title": "Atomic structure",
+   "points": [
+    "Atomic number = number of protons.",
+    "Mass number = protons + neutrons.",
+    "Isotopes have the same protons but different neutrons."
+   ]
+  },
+  {
+   "title": "The mole",
+   "points": [
+    "Moles = mass ÷ molar mass.",
+    "One mole contains 6.02 × 10²³ particles.",
+    "One mole of gas occupies 22.4 dm³ at s.t.p."
+   ]
+  },
+  {
+   "title": "Organic chemistry",
+   "points": [
+    "Alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂.",
+    "Unsaturated hydrocarbons decolourise bromine water.",
+    "Acid + alcohol ⇌ ester + water."
+   ]
+  }
+ ],
+ "physics": [
+  {
+   "title": "Motion",
+   "points": [
+    "v = u + at.",
+    "s = ut + ½at².",
+    "v² = u² + 2as."
+   ]
+  },
+  {
+   "title": "Electricity",
+   "points": [
+    "V = IR and P = IV.",
+    "Series: R = R₁ + R₂.",
+    "Parallel: 1/R = 1/R₁ + 1/R₂."
+   ]
+  },
+  {
+   "title": "Waves and light",
+   "points": [
+    "v = fλ.",
+    "Angle of incidence = angle of reflection.",
+    "A concave lens corrects short sight; a convex lens corrects long sight."
+   ]
+  }
+ ],
+ "economics": [
+  {
+   "title": "Demand and supply",
+   "points": [
+    "Demand rises as price falls, other things being equal.",
+    "Equilibrium is where quantity demanded equals quantity supplied.",
+    "A price ceiling below equilibrium causes shortage."
+   ]
+  },
+  {
+   "title": "Elasticity",
+   "points": [
+    "Elasticity = % change in quantity ÷ % change in price.",
+    "Greater than 1 is elastic; less than 1 is inelastic.",
+    "Necessities tend to be inelastic."
+   ]
+  },
+  {
+   "title": "Market structures",
+   "points": [
+    "Perfect competition: many sellers, identical goods.",
+    "Monopoly: one seller.",
+    "Oligopoly: a few large sellers."
+   ]
+  }
+ ],
+ "government": [
+  {
+   "title": "Organs of government",
+   "points": [
+    "The legislature makes laws.",
+    "The executive carries them out.",
+    "The judiciary interprets them."
+   ]
+  },
+  {
+   "title": "Constitutional development in Nigeria",
+   "points": [
+    "Clifford 1922: first elective principle.",
+    "Richards 1946: regional assemblies.",
+    "Macpherson 1951 and Lyttleton 1954: greater regional autonomy and federalism."
+   ]
+  },
+  {
+   "title": "Nigeria: key dates",
+   "points": [
+    "1914: amalgamation.",
+    "1960: independence.",
+    "1963: republic.",
+    "1999: return to civilian rule."
+   ]
+  }
+ ],
+ "accounts": [
+  {
+   "title": "Double entry",
+   "points": [
+    "Debit the receiver, credit the giver.",
+    "Assets and expenses increase by debit.",
+    "Liabilities, capital and income increase by credit."
+   ]
+  },
+  {
+   "title": "Final accounts",
+   "points": [
+    "Cost of goods sold = opening stock + purchases − closing stock.",
+    "Gross profit = sales − cost of goods sold.",
+    "Net profit = gross profit + other income − expenses."
+   ]
+  },
+  {
+   "title": "Errors",
+   "points": [
+    "Omission, commission, principle, original entry, reversal and compensating errors do not affect the trial balance.",
+    "Errors that do affect it are corrected through a suspense account."
+   ]
+  }
+ ],
+ "literature": [
+  {
+   "title": "Figures of speech",
+   "points": [
+    "Simile compares with \"like\" or \"as\"; metaphor compares directly.",
+    "Personification gives human qualities to things.",
+    "Hyperbole is deliberate exaggeration."
+   ]
+  },
+  {
+   "title": "Drama",
+   "points": [
+    "A soliloquy is spoken alone on stage.",
+    "Dramatic irony: the audience knows more than the character.",
+    "A tragedy ends in the fall of the hero."
+   ]
+  },
+  {
+   "title": "Poetry",
+   "points": [
+    "A sonnet has 14 lines.",
+    "A couplet has 2 lines, a quatrain 4, a sestet 6 and an octave 8.",
+    "An elegy mourns; an ode praises."
+   ]
+  }
+ ],
+ "health": [
+  {
+   "title": "Nutrition",
+   "points": [
+    "Carbohydrates and fats give energy.",
+    "Proteins build and repair tissue.",
+    "Vitamins and minerals protect against deficiency diseases."
+   ]
+  },
+  {
+   "title": "First aid",
+   "points": [
+    "Check that the scene is safe, then call for help.",
+    "Control severe bleeding with direct pressure.",
+    "Do not move a person with a suspected spinal injury unless there is danger."
+   ]
+  },
+  {
+   "title": "Fitness",
+   "points": [
+    "Health-related fitness includes endurance, strength, flexibility and body composition.",
+    "Warm up before and cool down after exercise."
+   ]
+  }
+ ],
+ "agric": [
+  {
+   "title": "Soil",
+   "points": [
+    "Sand drains quickly; clay holds water; loam is best for most crops.",
+    "Lime reduces soil acidity.",
+    "Cover crops and mulching reduce erosion."
+   ]
+  },
+  {
+   "title": "Crop production",
+   "points": [
+    "Legumes add nitrogen to the soil.",
+    "Crop rotation controls pests and maintains fertility.",
+    "Cassava is propagated by stem cuttings, plantain by suckers."
+   ]
+  },
+  {
+   "title": "Animal husbandry",
+   "points": [
+    "Cattle, sheep and goats are ruminants.",
+    "Approximate gestation: cow 283 days, goat and sheep 150, pig 114, rabbit 31.",
+    "Colostrum gives newborns antibodies."
+   ]
+  }
+ ],
+ "furthermaths": [
+  {
+   "title": "Complex numbers",
+   "points": [
+    "i² = −1.",
+    "|a + bi| = √(a² + b²).",
+    "The conjugate of a + bi is a − bi."
+   ]
+  },
+  {
+   "title": "Calculus",
+   "points": [
+    "d/dx(xⁿ) = nxⁿ⁻¹.",
+    "d/dx(sin x) = cos x and d/dx(cos x) = −sin x.",
+    "The integral of xⁿ is xⁿ⁺¹/(n + 1) + C, where n ≠ −1."
+   ]
+  },
+  {
+   "title": "Permutation and combination",
+   "points": [
+    "ⁿPᵣ = n!/(n − r)! when order matters.",
+    "ⁿCᵣ = n!/(r!(n − r)!) when order does not matter."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Water is transported from roots to leaves through the",
+  "options": [
+   "phloem",
+   "cambium",
+   "xylem",
+   "epidermis"
+  ],
+  "answer": "C",
+  "explanation": "Phloem carries manufactured food instead."
+ },
+ {
+  "number": 2,
+  "question": "A deficiency of vitamin C causes",
+  "options": [
+   "night blindness",
+   "beriberi",
+   "scurvy",
+   "rickets"
+  ],
+  "answer": "C",
+  "explanation": "Rickets is due to vitamin D, and night blindness to vitamin A."
+ },
+ {
+  "number": 3,
+  "question": "Which of these is a sex-linked condition in humans?",
+  "options": [
+   "Goitre",
+   "Sickle-cell anaemia",
+   "Haemophilia",
+   "Albinism"
+  ],
+  "answer": "C",
+  "explanation": "The haemophilia gene is carried on the X chromosome."
+ },
+ {
+  "number": 4,
+  "question": "Which chamber of the heart pumps blood to the whole body?",
+  "options": [
+   "Right auricle",
+   "Right ventricle",
+   "Left ventricle",
+   "Left auricle"
+  ],
+  "answer": "C",
+  "explanation": "The left ventricle has the thickest wall."
+ },
+ {
+  "number": 5,
+  "question": "An association in which both organisms benefit is called",
+  "options": [
+   "mutualism",
+   "parasitism",
+   "commensalism",
+   "predation"
+  ],
+  "answer": "A",
+  "explanation": "Lichens are an example."
+ },
+ {
+  "number": 6,
+  "question": "Which blood group is known as the universal donor?",
+  "options": [
+   "B negative",
+   "AB positive",
+   "A positive",
+   "O negative"
+  ],
+  "answer": "D",
+  "explanation": "O negative red cells carry no A, B or Rh antigens."
+ },
+ {
+  "number": 7,
+  "question": "Gaseous exchange in insects takes place through the",
+  "options": [
+   "skin",
+   "lungs",
+   "gills",
+   "tracheal system"
+  ],
+  "answer": "D",
+  "explanation": "Air enters through the spiracles."
+ },
+ {
+  "number": 8,
+  "question": "Which part of the brain controls balance?",
+  "options": [
+   "Cerebellum",
+   "Medulla oblongata",
+   "Cerebrum",
+   "Hypothalamus"
+  ],
+  "answer": "A",
+  "explanation": "The cerebellum coordinates posture and movement."
+ },
+ {
+  "number": 9,
+  "question": "The theory of evolution by natural selection was proposed by",
+  "options": [
+   "Gregor Mendel",
+   "Louis Pasteur",
+   "Robert Hooke",
+   "Charles Darwin"
+  ],
+  "answer": "D",
+  "explanation": "Mendel is known for inheritance."
+ },
+ {
+  "number": 10,
+  "question": "Which of these animals is a mammal?",
+  "options": [
+   "Lizard",
+   "Pigeon",
+   "Bat",
+   "Toad"
+  ],
+  "answer": "C",
+  "explanation": "Bats have fur and suckle their young."
+ }
+]

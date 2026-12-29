@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "If z = 3 + 4i, find |z|.",
+  "options": [
+   "1",
+   "5",
+   "25",
+   "7"
+  ],
+  "answer": "B",
+  "explanation": "√(3² + 4²) = 5."
+ },
+ {
+  "number": 2,
+  "question": "Evaluate i² where i = √−1.",
+  "options": [
+   "−i",
+   "1",
+   "−1",
+   "i"
+  ],
+  "answer": "C",
+  "explanation": "This is the definition of the imaginary unit."
+ },
+ {
+  "number": 3,
+  "question": "Find the coefficient of x² in the expansion of (1 + x)⁵.",
+  "options": [
+   "20",
+   "5",
+   "10",
+   "15"
+  ],
+  "answer": "C",
+  "explanation": "⁵C₂ = 10."
+ },
+ {
+  "number": 4,
+  "question": "Find the scalar product of a = 2i + 3j and b = 4i − j.",
+  "options": [
+   "11",
+   "−3",
+   "8",
+   "5"
+  ],
+  "answer": "D",
+  "explanation": "2 × 4 + 3 × (−1) = 5."
+ },
+ {
+  "number": 5,
+  "question": "Differentiate sin 2x with respect to x.",
+  "options": [
+   "−2 cos 2x",
+   "2 sin x",
+   "2 cos 2x",
+   "cos 2x"
+  ],
+  "answer": "C",
+  "explanation": "Use the chain rule."
+ },
+ {
+  "number": 6,
+  "question": "Evaluate the limit of (x² − 4)/(x − 2) as x approaches 2.",
+  "options": [
+   "It does not exist",
+   "0",
+   "2",
+   "4"
+  ],
+  "answer": "D",
+  "explanation": "The expression simplifies to x + 2."
+ },
+ {
+  "number": 7,
+  "question": "The sum to infinity of 1 + 1/2 + 1/4 + … is",
+  "options": [
+   "3/2",
+   "1",
+   "2",
+   "infinite"
+  ],
+  "answer": "C",
+  "explanation": "a/(1 − r) = 1/(1 − ½) = 2."
+ },
+ {
+  "number": 8,
+  "question": "If α and β are the roots of 2x² − 6x + 3 = 0, find α + β.",
+  "options": [
+   "3",
+   "6",
+   "−3",
+   "3/2"
+  ],
+  "answer": "A",
+  "explanation": "−b/a = 6/2 = 3."
+ },
+ {
+  "number": 9,
+  "question": "Find the inverse of f(x) = 2x + 5.",
+  "options": [
+   "x/2 − 5",
+   "(x + 5)/2",
+   "(x − 5)/2",
+   "2x − 5"
+  ],
+  "answer": "C",
+  "explanation": "Let y = 2x + 5 and make x the subject."
+ },
+ {
+  "number": 10,
+  "question": "Find the centre of the circle x² + y² − 6x + 4y − 3 = 0.",
+  "options": [
+   "(3, −2)",
+   "(6, −4)",
+   "(−3, 2)",
+   "(−6, 4)"
+  ],
+  "answer": "A",
+  "explanation": "Completing the square: (x − 3)² + (y + 2)² = 16."
+ }
+]

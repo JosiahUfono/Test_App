@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "What is the kinetic energy of a 2 kg body moving at 3 m/s?",
+  "options": [
+   "6 J",
+   "18 J",
+   "9 J",
+   "3 J"
+  ],
+  "answer": "C",
+  "explanation": "½mv² = ½ × 2 × 9 = 9."
+ },
+ {
+  "number": 2,
+  "question": "Convert 27 °C to kelvin.",
+  "options": [
+   "246 K",
+   "273 K",
+   "300 K",
+   "327 K"
+  ],
+  "answer": "C",
+  "explanation": "27 + 273 = 300."
+ },
+ {
+  "number": 3,
+  "question": "Which instrument measures atmospheric pressure?",
+  "options": [
+   "Hydrometer",
+   "Ammeter",
+   "Barometer",
+   "Hygrometer"
+  ],
+  "answer": "C",
+  "explanation": "A hydrometer measures relative density and a hygrometer measures humidity."
+ },
+ {
+  "number": 4,
+  "question": "The bending of light as it passes from air into glass is called",
+  "options": [
+   "reflection",
+   "refraction",
+   "diffraction",
+   "dispersion"
+  ],
+  "answer": "B",
+  "explanation": "It is caused by a change in the speed of light."
+ },
+ {
+  "number": 5,
+  "question": "A body of mass 5 kg is lifted through 4 m. The work done against gravity is (g = 10 m/s²)",
+  "options": [
+   "50 J",
+   "20 J",
+   "80 J",
+   "200 J"
+  ],
+  "answer": "D",
+  "explanation": "mgh = 5 × 10 × 4."
+ },
+ {
+  "number": 6,
+  "question": "A radioactive substance has a half-life of 3 days. What fraction remains after 9 days?",
+  "options": [
+   "1/9",
+   "1/6",
+   "1/8",
+   "1/3"
+  ],
+  "answer": "C",
+  "explanation": "Three half-lives: ½ × ½ × ½."
+ },
+ {
+  "number": 7,
+  "question": "A transformer works on the principle of",
+  "options": [
+   "thermionic emission",
+   "electromagnetic induction",
+   "electrolysis",
+   "electrostatics"
+  ],
+  "answer": "B",
+  "explanation": "A changing current in the primary induces an e.m.f. in the secondary."
+ },
+ {
+  "number": 8,
+  "question": "The density of a body of mass 40 g and volume 8 cm³ is",
+  "options": [
+   "5 g/cm³",
+   "0.2 g/cm³",
+   "320 g/cm³",
+   "48 g/cm³"
+  ],
+  "answer": "A",
+  "explanation": "Density = mass ÷ volume."
+ },
+ {
+  "number": 9,
+  "question": "Which lens is used to correct short-sightedness?",
+  "options": [
+   "Convex lens",
+   "Plane glass",
+   "Concave lens",
+   "Cylindrical lens"
+  ],
+  "answer": "C",
+  "explanation": "It diverges light so the image forms on the retina."
+ },
+ {
+  "number": 10,
+  "question": "Hooke's law states that extension is proportional to the applied force provided the",
+  "options": [
+   "force is large",
+   "wire is thick",
+   "temperature is high",
+   "elastic limit is not exceeded"
+  ],
+  "answer": "D",
+  "explanation": "Beyond the elastic limit the material does not fully recover."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Which of these is an allotrope of carbon?",
+  "options": [
+   "Quartz",
+   "Bronze",
+   "Diamond",
+   "Marble"
+  ],
+  "answer": "C",
+  "explanation": "Graphite is another allotrope."
+ },
+ {
+  "number": 2,
+  "question": "Brass is an alloy of copper and",
+  "options": [
+   "zinc",
+   "aluminium",
+   "tin",
+   "lead"
+  ],
+  "answer": "A",
+  "explanation": "Bronze is copper and tin."
+ },
+ {
+  "number": 3,
+  "question": "Which gas is prepared industrially by the Haber process?",
+  "options": [
+   "Chlorine",
+   "Sulphur(VI) oxide",
+   "Ammonia",
+   "Oxygen"
+  ],
+  "answer": "C",
+  "explanation": "N₂ + 3H₂ ⇌ 2NH₃."
+ },
+ {
+  "number": 4,
+  "question": "How many moles are there in 36 g of water? (H = 1, O = 16)",
+  "options": [
+   "0.5",
+   "1",
+   "18",
+   "2"
+  ],
+  "answer": "D",
+  "explanation": "36 ÷ 18 = 2."
+ },
+ {
+  "number": 5,
+  "question": "A catalyst increases the rate of a reaction by",
+  "options": [
+   "increasing the concentration",
+   "raising the temperature",
+   "changing the products",
+   "lowering the activation energy"
+  ],
+  "answer": "D",
+  "explanation": "It provides an alternative pathway."
+ },
+ {
+  "number": 6,
+  "question": "The process by which vegetable oils are converted to margarine is",
+  "options": [
+   "hydrogenation",
+   "saponification",
+   "fermentation",
+   "cracking"
+  ],
+  "answer": "A",
+  "explanation": "Hydrogen is added across C=C bonds with a nickel catalyst."
+ },
+ {
+  "number": 7,
+  "question": "What is the oxidation number of sulphur in H₂SO₄?",
+  "options": [
+   "−2",
+   "+4",
+   "+2",
+   "+6"
+  ],
+  "answer": "D",
+  "explanation": "2(+1) + S + 4(−2) = 0."
+ },
+ {
+  "number": 8,
+  "question": "Which substance causes permanent hardness of water?",
+  "options": [
+   "Potassium trioxonitrate(V)",
+   "Sodium chloride",
+   "Calcium tetraoxosulphate(VI)",
+   "Calcium hydrogentrioxocarbonate(IV)"
+  ],
+  "answer": "C",
+  "explanation": "Hydrogentrioxocarbonates cause temporary hardness, which boiling removes."
+ },
+ {
+  "number": 9,
+  "question": "The reaction between an acid and an alcohol produces",
+  "options": [
+   "a salt and hydrogen",
+   "a ketone and water",
+   "an alkane and water",
+   "an ester and water"
+  ],
+  "answer": "D",
+  "explanation": "This is esterification."
+ },
+ {
+  "number": 10,
+  "question": "Which particle has a negligible mass and a negative charge?",
+  "options": [
+   "Alpha particle",
+   "Electron",
+   "Neutron",
+   "Proton"
+  ],
+  "answer": "B",
+  "explanation": "The electron's mass is about 1/1840 that of a proton."
+ }
+]

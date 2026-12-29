@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "The sum of the interior angles of a hexagon is",
+  "options": [
+   "360°",
+   "540°",
+   "720°",
+   "1080°"
+  ],
+  "answer": "C",
+  "explanation": "(n − 2) × 180° = 4 × 180° = 720°."
+ },
+ {
+  "number": 2,
+  "question": "If P = {1, 2, 3, 4} and Q = {3, 4, 5}, find P ∩ Q.",
+  "options": [
+   "{1, 2, 3, 4, 5}",
+   "{3, 4}",
+   "{5}",
+   "{1, 2}"
+  ],
+  "answer": "B",
+  "explanation": "The intersection contains elements in both sets."
+ },
+ {
+  "number": 3,
+  "question": "Find the gradient of the line 2y = 6x − 4.",
+  "options": [
+   "6",
+   "2",
+   "−2",
+   "3"
+  ],
+  "answer": "D",
+  "explanation": "Dividing by 2 gives y = 3x − 2."
+ },
+ {
+  "number": 4,
+  "question": "Evaluate sin 30° + cos 60°.",
+  "options": [
+   "1/2",
+   "√3",
+   "0",
+   "1"
+  ],
+  "answer": "D",
+  "explanation": "Each is 1/2, so the sum is 1."
+ },
+ {
+  "number": 5,
+  "question": "Find the area of a circle of radius 7 cm. (Take π = 22/7)",
+  "options": [
+   "49 cm²",
+   "308 cm²",
+   "44 cm²",
+   "154 cm²"
+  ],
+  "answer": "D",
+  "explanation": "πr² = 22/7 × 49 = 154."
+ },
+ {
+  "number": 6,
+  "question": "Solve the inequality 2x + 3 < 9.",
+  "options": [
+   "x > 6",
+   "x < 6",
+   "x > 3",
+   "x < 3"
+  ],
+  "answer": "D",
+  "explanation": "2x < 6, so x < 3."
+ },
+ {
+  "number": 7,
+  "question": "Find the determinant of the matrix with rows (3, 2) and (1, 4).",
+  "options": [
+   "5",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": "B",
+  "explanation": "3 × 4 − 2 × 1 = 10."
+ },
+ {
+  "number": 8,
+  "question": "If y varies directly as x, and y = 12 when x = 4, find y when x = 7.",
+  "options": [
+   "84",
+   "21",
+   "15",
+   "28"
+  ],
+  "answer": "B",
+  "explanation": "k = 12/4 = 3, so y = 3 × 7 = 21."
+ },
+ {
+  "number": 9,
+  "question": "In how many ways can the letters of the word GOAT be arranged?",
+  "options": [
+   "24",
+   "12",
+   "16",
+   "4"
+  ],
+  "answer": "A",
+  "explanation": "Four different letters: 4! = 24."
+ },
+ {
+  "number": 10,
+  "question": "Evaluate the integral of 2x from x = 0 to x = 3.",
+  "options": [
+   "3",
+   "9",
+   "6",
+   "18"
+  ],
+  "answer": "B",
+  "explanation": "[x²] from 0 to 3 = 9."
+ }
+]

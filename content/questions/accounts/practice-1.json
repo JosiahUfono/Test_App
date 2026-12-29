@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "The accounting equation is",
+  "options": [
+   "Assets = Capital − Liabilities",
+   "Liabilities = Assets + Capital",
+   "Assets = Capital + Liabilities",
+   "Capital = Assets + Liabilities"
+  ],
+  "answer": "C",
+  "explanation": "Every transaction keeps this equation in balance."
+ },
+ {
+  "number": 2,
+  "question": "In double entry, every debit must have a corresponding",
+  "options": [
+   "invoice",
+   "balance",
+   "receipt",
+   "credit"
+  ],
+  "answer": "D",
+  "explanation": "This is the basis of double entry."
+ },
+ {
+  "number": 3,
+  "question": "Which book records credit sales?",
+  "options": [
+   "Purchases journal",
+   "Cash book",
+   "Returns inwards journal",
+   "Sales journal"
+  ],
+  "answer": "D",
+  "explanation": "It is also called the sales day book."
+ },
+ {
+  "number": 4,
+  "question": "A trial balance is prepared to",
+  "options": [
+   "show profit for the year",
+   "list customers",
+   "check the arithmetical accuracy of the ledger",
+   "record cash transactions"
+  ],
+  "answer": "C",
+  "explanation": "It does not reveal every type of error."
+ },
+ {
+  "number": 5,
+  "question": "Opening stock ₦2,000, purchases ₦10,000 and closing stock ₦3,000. The cost of goods sold is",
+  "options": [
+   "₦15,000",
+   "₦5,000",
+   "₦9,000",
+   "₦11,000"
+  ],
+  "answer": "C",
+  "explanation": "2,000 + 10,000 − 3,000 = 9,000."
+ },
+ {
+  "number": 6,
+  "question": "Gross profit is sales less",
+  "options": [
+   "closing stock",
+   "cost of goods sold",
+   "all expenses",
+   "drawings"
+  ],
+  "answer": "B",
+  "explanation": "Expenses are then deducted to obtain net profit."
+ },
+ {
+  "number": 7,
+  "question": "Which of these is a current asset?",
+  "options": [
+   "Machinery",
+   "Stock",
+   "Motor vehicle",
+   "Building"
+  ],
+  "answer": "B",
+  "explanation": "Current assets are expected to be turned into cash within a year."
+ },
+ {
+  "number": 8,
+  "question": "Which of these is a current liability?",
+  "options": [
+   "Debtors",
+   "Ten-year loan",
+   "Trade creditors",
+   "Capital"
+  ],
+  "answer": "C",
+  "explanation": "It is due for payment within a year."
+ },
+ {
+  "number": 9,
+  "question": "A machine costing ₦50,000 is depreciated at 10% per annum on a straight-line basis with no scrap value. Annual depreciation is",
+  "options": [
+   "₦5,000",
+   "₦45,000",
+   "₦500",
+   "₦10,000"
+  ],
+  "answer": "A",
+  "explanation": "10% of 50,000 is charged every year."
+ },
+ {
+  "number": 10,
+  "question": "Goods taken by the owner for personal use are recorded as",
+  "options": [
+   "drawings",
+   "sales",
+   "purchases returned",
+   "discount"
+  ],
+  "answer": "A",
+  "explanation": "Drawings reduce capital."
+ }
+]

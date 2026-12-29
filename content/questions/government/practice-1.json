@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "Nigeria became independent on",
+  "options": [
+   "1 October 1960",
+   "1 October 1963",
+   "29 May 1999",
+   "1 January 1914"
+  ],
+  "answer": "A",
+  "explanation": "Nigeria became a republic in 1963."
+ },
+ {
+  "number": 2,
+  "question": "The Northern and Southern Protectorates were amalgamated in",
+  "options": [
+   "1946",
+   "1900",
+   "1922",
+   "1914"
+  ],
+  "answer": "D",
+  "explanation": "The amalgamation was carried out by Lord Lugard."
+ },
+ {
+  "number": 3,
+  "question": "The organ of government that makes laws is the",
+  "options": [
+   "executive",
+   "legislature",
+   "civil service",
+   "judiciary"
+  ],
+  "answer": "B",
+  "explanation": "The executive implements laws and the judiciary interprets them."
+ },
+ {
+  "number": 4,
+  "question": "The principle of separation of powers is associated with",
+  "options": [
+   "Karl Marx",
+   "Adam Smith",
+   "Montesquieu",
+   "Machiavelli"
+  ],
+  "answer": "C",
+  "explanation": "He developed it in The Spirit of the Laws."
+ },
+ {
+  "number": 5,
+  "question": "A system in which power is shared between central and component units is",
+  "options": [
+   "confederation of tribes",
+   "federalism",
+   "unitary government",
+   "monarchy"
+  ],
+  "answer": "B",
+  "explanation": "Nigeria operates a federal system."
+ },
+ {
+  "number": 6,
+  "question": "Which constitution introduced elective principle into Nigeria?",
+  "options": [
+   "Macpherson Constitution of 1951",
+   "Lyttleton Constitution of 1954",
+   "Clifford Constitution of 1922",
+   "Richards Constitution of 1946"
+  ],
+  "answer": "C",
+  "explanation": "It allowed elected members for Lagos and Calabar."
+ },
+ {
+  "number": 7,
+  "question": "Who was Nigeria's first executive president?",
+  "options": [
+   "Nnamdi Azikiwe",
+   "Abubakar Tafawa Balewa",
+   "Shehu Shagari",
+   "Olusegun Obasanjo"
+  ],
+  "answer": "C",
+  "explanation": "Azikiwe was a ceremonial president; Shagari took office in 1979."
+ },
+ {
+  "number": 8,
+  "question": "Universal adult suffrage means that",
+  "options": [
+   "all qualified adults may vote",
+   "only men may vote",
+   "everyone including children may vote",
+   "only taxpayers may vote"
+  ],
+  "answer": "A",
+  "explanation": "Voting is not restricted by sex, wealth or education."
+ },
+ {
+  "number": 9,
+  "question": "The headquarters of the African Union is in",
+  "options": [
+   "Abuja",
+   "Accra",
+   "Cairo",
+   "Addis Ababa"
+  ],
+  "answer": "D",
+  "explanation": "Addis Ababa is the capital of Ethiopia."
+ },
+ {
+  "number": 10,
+  "question": "How many members sit in the Nigerian Senate?",
+  "options": [
+   "36",
+   "360",
+   "109",
+   "100"
+  ],
+  "answer": "C",
+  "explanation": "Three from each of 36 states and one from the FCT."
+ }
+]

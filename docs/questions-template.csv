@@ -1,0 +1,4 @@
+subject,year,number,question,a,b,c,d,answer,explanation,passage,image
+economics,2020,1,"Type the question here. Use quotes if it contains commas, like this.",First option,Second option,Third option,Fourth option,C,Optional reason for the answer,,
+english,2020,1,Question about the passage,First option,Second option,Third option,Fourth option,A,,"Repeat the same passage on every question that uses it.",
+physics,2020,1,Question with a diagram,First option,Second option,Third option,Fourth option,B,,,/images/physics-2020-1.png

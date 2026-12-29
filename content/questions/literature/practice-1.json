@@ -1,0 +1,122 @@
+[
+ {
+  "number": 1,
+  "question": "A comparison that uses \"like\" or \"as\" is",
+  "options": [
+   "a simile",
+   "a metaphor",
+   "an irony",
+   "a hyperbole"
+  ],
+  "answer": "A",
+  "explanation": "A metaphor compares without those words."
+ },
+ {
+  "number": 2,
+  "question": "\"The wind whispered through the trees\" is an example of",
+  "options": [
+   "euphemism",
+   "personification",
+   "simile",
+   "paradox"
+  ],
+  "answer": "B",
+  "explanation": "A human action is given to the wind."
+ },
+ {
+  "number": 3,
+  "question": "A poem of fourteen lines is a",
+  "options": [
+   "ballad",
+   "limerick",
+   "sonnet",
+   "haiku"
+  ],
+  "answer": "C",
+  "explanation": "Shakespearean and Petrarchan are two types."
+ },
+ {
+  "number": 4,
+  "question": "The main character in a literary work is the",
+  "options": [
+   "protagonist",
+   "antagonist",
+   "narrator",
+   "foil"
+  ],
+  "answer": "A",
+  "explanation": "The antagonist opposes the protagonist."
+ },
+ {
+  "number": 5,
+  "question": "Things Fall Apart was written by",
+  "options": [
+   "Chinua Achebe",
+   "Cyprian Ekwensi",
+   "Ngũgĩ wa Thiong'o",
+   "Wole Soyinka"
+  ],
+  "answer": "A",
+  "explanation": "It was published in 1958."
+ },
+ {
+  "number": 6,
+  "question": "The Lion and the Jewel is a play by",
+  "options": [
+   "Femi Osofisan",
+   "Wole Soyinka",
+   "J. P. Clark",
+   "Ola Rotimi"
+  ],
+  "answer": "B",
+  "explanation": "Its characters include Baroka, Sidi and Lakunle."
+ },
+ {
+  "number": 7,
+  "question": "Macbeth is best described as a",
+  "options": [
+   "comedy",
+   "farce",
+   "tragedy",
+   "satire"
+  ],
+  "answer": "C",
+  "explanation": "The hero falls through ambition."
+ },
+ {
+  "number": 8,
+  "question": "\"I have told you a million times\" is an example of",
+  "options": [
+   "hyperbole",
+   "litotes",
+   "simile",
+   "oxymoron"
+  ],
+  "answer": "A",
+  "explanation": "It is deliberate exaggeration."
+ },
+ {
+  "number": 9,
+  "question": "The repetition of consonant sounds at the beginning of nearby words is",
+  "options": [
+   "onomatopoeia",
+   "alliteration",
+   "rhyme",
+   "assonance"
+  ],
+  "answer": "B",
+  "explanation": "Assonance is the repetition of vowel sounds."
+ },
+ {
+  "number": 10,
+  "question": "A speech in which a character alone on stage reveals his thoughts is",
+  "options": [
+   "a dialogue",
+   "a soliloquy",
+   "an aside",
+   "an epilogue"
+  ],
+  "answer": "B",
+  "explanation": "\"To be, or not to be\" is a famous example."
+ }
+]
